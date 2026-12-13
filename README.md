@@ -1,4 +1,5 @@
 # Photo-geodata-removing-script
+Vibe coding Chat GPT 6.2 Sol. 
 Python script removes geodata from photos on both Windows and linux, tested on Windows 11
 PHOTO GEO CLEANER
 How to check and remove geolocation metadata from photos
