@@ -1,4 +1,4 @@
-"""Vibecoding GPT Sol 5.2. Audit and remove recognized geolocation tags from smartphone photos.
+"""Audit and remove recognized geolocation tags from smartphone photos.
 
 Python 3.9+. Put ExifTool beside this script or on PATH.
 Run: py -3 photo_geo_cleaner.py
